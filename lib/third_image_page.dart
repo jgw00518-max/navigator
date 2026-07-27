@@ -17,7 +17,7 @@ class ThirdImagePage extends StatelessWidget {
             Image.asset(
               'images/ball.jpg',
               width:200
-              ),
+            ),
               Padding(
               padding: const EdgeInsets.fromLTRB(0, 15, 0, 30),
               child: ElevatedButton(
