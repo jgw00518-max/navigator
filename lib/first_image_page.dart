@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:navigator_ex/home.dart';
 
 class FirstImagePage extends StatelessWidget {
   const FirstImagePage({super.key});
@@ -33,7 +32,7 @@ class FirstImagePage extends StatelessWidget {
                   minimumSize: Size(175, 40)
                 ), 
                 child: Text("Go to the home"),
-                ),
+            ),
           ],
         ),
       ),
