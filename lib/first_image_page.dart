@@ -25,9 +25,10 @@ class FirstImagePage extends StatelessWidget {
               child: Text("Go to the first_page"),
               ),
               ElevatedButton(
-                onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (context) {
-                  return Home();
-                })),
+                onPressed: () {
+                  Navigator.pop(context);
+                  Navigator.pop(context);
+                },
                 style: ElevatedButton.styleFrom(
                   minimumSize: Size(175, 40)
                 ), 
