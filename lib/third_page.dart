@@ -5,6 +5,28 @@ class ThirdPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Screen 3rd'),
+      ),
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Text('Screen 3rd'),
+
+            ElevatedButton(
+              onPressed: (){
+                Navigator.pushNamed(
+                  context, 
+                  '/3rdImage',
+                );
+              }, 
+              child: const Text('Third Image Page'),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
