@@ -17,7 +17,7 @@ class ThirdImagePage extends StatelessWidget {
             Image.asset(
               'images/ball.jpg',
               width:200
-              ),
+            ),
               Padding(
               padding: const EdgeInsets.fromLTRB(0, 15, 0, 30),
               child: ElevatedButton(
@@ -25,7 +25,7 @@ class ThirdImagePage extends StatelessWidget {
                   Navigator.pop(context);
                   Navigator.pop(context);
                 }, 
-                child: Text("Go to Home")
+                child: Text("Go Home")
               ),
             ),
             ElevatedButton(
