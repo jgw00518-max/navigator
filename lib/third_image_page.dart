@@ -20,6 +20,12 @@ class ThirdImagePage extends StatelessWidget {
             ElevatedButton(
               onPressed: (){
                 Navigator.pop(context);
+              }, 
+              child: const Text('Go to third page'),
+              ),
+            ElevatedButton(
+              onPressed: (){
+                Navigator.pop(context);
                 Navigator.pop(context);
               }, 
               child: const Text('Go Home'),
