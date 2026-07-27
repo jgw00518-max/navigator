@@ -13,6 +13,7 @@ class ThirdImagePage extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            Image.asset('images/ball.jpg'),
             const Text(
               'Third Image',
             ),

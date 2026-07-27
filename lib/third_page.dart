@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:navigator_ex/third_image_page.dart';
 
 class ThirdPage extends StatelessWidget {
   const ThirdPage({super.key});
@@ -17,11 +18,10 @@ class ThirdPage extends StatelessWidget {
 
             ElevatedButton(
               onPressed: (){
-                Navigator.pushNamed(
-                  context, 
-                  '/3rdImage',
-                );
-              }, 
+                Navigator.push(context, MaterialPageRoute(builder: (context){
+                return ThirdImagePage();  
+                }));
+              },
               child: const Text('Third Image Page'),
             ),
           ],
