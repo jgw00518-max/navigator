@@ -9,13 +9,24 @@ class ThirdImagePage extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Third Image Page'),
       ),
+
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Image.asset('images/ball.jpg'),
-            const Text(
-              'Third Image',
+            Image.asset(
+              'images/ball.jpg',
+              width:200
+              ),
+              Padding(
+              padding: const EdgeInsets.fromLTRB(0, 15, 0, 30),
+              child: ElevatedButton(
+                onPressed: () {
+                  Navigator.pop(context);
+                  Navigator.pop(context);
+                }, 
+                child: Text("Go to Home")
+              ),
             ),
             ElevatedButton(
               onPressed: (){
@@ -29,7 +40,7 @@ class ThirdImagePage extends StatelessWidget {
                 Navigator.pop(context);
               }, 
               child: const Text('Go Home'),
-              )
+            )
           ],
         ),
       ),
