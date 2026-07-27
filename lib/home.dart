@@ -8,6 +8,7 @@ class Home extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("Main Screen"),
+        centerTitle: true,
       ),
       body: Center(
         child: Column(
